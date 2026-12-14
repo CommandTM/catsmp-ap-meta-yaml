@@ -1,7 +1,7 @@
 meta_description: Cat SMP meta.yaml
 Jigsaw:
   minimum_number_of_pieces_per_bundle: 10
-  add_fillers: 'false'
+  add_fillers: false
   enable_clues: true
 Kingdom Hearts 2:
   FillerItemsLocal: true
@@ -16,4 +16,10 @@ Rabbit and Steel:
     excluded_kingdoms: []
     item_sanity: none
 Plants Vs Zombies Fusion:
-  minigame_sanity: 'none'
+  minigame_sanity: 'off'
+Lethal Company:
+    hard_moon_required_grade: c
+    all_moon_required_grade: c
+    num_quotas: 0
+Armored Core:
+  shopsanity: false
